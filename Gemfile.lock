@@ -1,0 +1,20 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    ruby-mp3info (0.8.10)
+
+PLATFORMS
+  ruby
+  x86_64-linux
+
+DEPENDENCIES
+  ruby-mp3info
+
+CHECKSUMS
+  ruby-mp3info (0.8.10) sha256=3cc7fe156c7959209c2162fe2e2a28a7e5c79b877c608fbd136c9a7233860687
+
+RUBY VERSION
+  ruby 4.0.2
+
+BUNDLED WITH
+  4.0.6
